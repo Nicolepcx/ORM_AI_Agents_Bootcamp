@@ -1,0 +1,12 @@
+streamlit==1.66.0
+streamlit-code-editor==0.1.22
+plotly==7.2.0
+pandas
+python-dotenv==1.2.4
+openai==3.68.0
+pydantic==2.14.4
+langgraph==1.3.3
+langchain==1.6.0
+langchain-core==1.9.4
+langchain-openai==1.8.9
+httpx

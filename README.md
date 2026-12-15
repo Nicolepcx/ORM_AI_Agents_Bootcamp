@@ -8,10 +8,13 @@ This repository contains the hands-on exercises for the O’Reilly Live Event:
 
 ```
 .
-├── hands_on/  # Hands-on exercises
-├── helper_functions/  # Helper functions for some notebooks     
+├── hands_on/    # Hands-on notebooks (one or two per session)
+├── demo/        # Demo notebooks shown live
+├── course_app/  # Guided lab app (Streamlit) for the hands-on exercises
 └── README.md
 ```
+
+**Jump to:** [all notebooks with Open-in-Colab links](#notebooks) · [running the notebooks](#running-the-notebooks)
 
 ---
 
@@ -183,120 +186,159 @@ Add policy checks and validation to an existing workflow.
 
 ## Notebooks
 
-Every notebook can be opened and run on Google Colab directly from the links below. Just click the **Open In Colab** badge next to the notebook you want to run. Notebooks are grouped by the day and session encoded in their filenames; `_SOLUTIONS` / `_solution` notebooks contain the completed versions of the corresponding exercises.
+Every notebook opens directly in Google Colab: click the **Open In Colab** badge next to it. Each session has demo notebooks (shown live) and hands-on notebooks (yours to run and change).
 
 ### Day 1 – Foundations and Multi-Agent Design
 
 #### Session 1 — From Stateless LLM to Stateful Agent
 
-**Demos**
+**Hands-on**
+
 | Notebook | Colab |
 |---|---|
-| LLM State | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_1_SESSION_1_LLM_state.ipynb) |
+| Stateful LangGraph agent with web search | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_1_langgraph_web_search.ipynb) |
+
+**Demos**
+
+| Notebook | Colab |
+|---|---|
+| LLM state: from stateless calls to a stateful agent | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_1_DEMO_SESSION_1_LLM_state.ipynb) |
 
 #### Session 2 — Structured Reasoning and Test-Time Intelligence
 
 **Hands-on**
+
 | Notebook | Colab |
 |---|---|
-| Tree-of-Thought (ToT) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_2_ToT.ipynb) |
+| Tree of Thoughts (ToT): planner and judge | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_2_ToT.ipynb) |
+
+**Demos**
+
+| Notebook | Colab |
+|---|---|
+| Chain of Thought (CoT) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_1_DEMO_SESSION_2_CoT.ipynb) |
+| ReAct | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_1_DEMO_SESSION_2_react.ipynb) |
 
 #### Session 3 — Human-in-the-Loop Safeguards
 
-**Demos**
+**Hands-on**
+
 | Notebook | Colab |
 |---|---|
-| Human-in-the-Loop (HITL) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_1_DEMO_SESSION_3_HITL.ipynb) |
+| Human approval gates (HITL) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_3_HITL.ipynb) |
+
+**Demos**
+
+| Notebook | Colab |
+|---|---|
+| Human-in-the-loop (HITL) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_1_DEMO_SESSION_3_HITL.ipynb) |
 
 #### Session 4 — From Single Agent to Multi-Agent System
 
-**Demos**
-| Notebook | Colab |
-|---|---|
-| HITL Agent Workflow | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_1_DEMO_SESSION_4_HITL_AGENT_WORKFLOW.ipynb) |
-| HITL Agent Workflow — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_1_DEMO_SESSION_4_HITL_AGENT_WORKFLOW_SOLUTIONS.ipynb) |
-| Hierarchical Agent Teams | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_1_DEMO_SESSION_4_hierarchical_agent_teams.ipynb) |
-| Swarms | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_1_DEMO_SESSION_4_swarms.ipynb) |
-
 **Hands-on**
+
 | Notebook | Colab |
 |---|---|
-| Hierarchical Agent Teams | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_4_hierarchical_agent_teams.ipynb) |
-| Hierarchical Agent Teams — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_4_hierarchical_agent_teams_SOLUTIONS.ipynb) |
-| Hierarchical Agent Teams — Solutions (Copy) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/Copy_of_DAY_1_HANDS_ON_SESSION_4_hierarchical_agent_teams_SOLUTIONS.ipynb) |
+| Hierarchical agent teams | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_4_hierarchical_agent_teams.ipynb) |
+
+**Demos**
+
+| Notebook | Colab |
+|---|---|
+| Hierarchical agent teams | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_1_DEMO_SESSION_4_hierarchical_agent_teams.ipynb) |
+| Swarms | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_1_DEMO_SESSION_4_swarms.ipynb) |
 
 #### Session 5 — Communication Patterns in MAS
 
+**Hands-on**
+
+| Notebook | Colab |
+|---|---|
+| Swapping communication patterns | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_SESSION_5_communication_patterns_exchange.ipynb) |
+
 **Demos**
+
 | Notebook | Colab |
 |---|---|
-| Communication Patterns | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/communication_patterns.ipynb) |
-
-**Hands-on**
-| Notebook | Colab |
-|---|---|
-| Communication Patterns Exchange — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_communication_patterns_exchange_SOLUTIONS.ipynb) |
-
-#### Other Day 1 Notebooks
-
-**Hands-on**
-| Notebook | Colab |
-|---|---|
-| Stakeholder Chaos to Structure | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_stakeholder_chaos_to_structure.ipynb) |
-| Stakeholder Chaos to Structure — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_stakeholder_chaos_to_structure_SOLUTIONS.ipynb) |
-| Structured Spec with LangGraph — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_structured_spec_langgraph_SOLUTIONS.ipynb) |
-| LangGraph Web Search | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_langgraph_web_search.ipynb) |
-| LangGraph Logging & Checkpointing — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_1_HANDS_ON_langgraph_logging_checkpointing_SOLUTIONS.ipynb) |
+| Communication patterns | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_1_DEMO_SESSION_5_communication_patterns.ipynb) |
 
 ### Day 2 – Production-Ready Systems
+
+#### Session 1 — Structured Data and MCP
+
+**Hands-on**
+
+| Notebook | Colab |
+|---|---|
+| Stakeholder chaos to structure | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_SESSION_1_stakeholder_chaos_to_structure.ipynb) |
+| Structured spec with LangGraph | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_SESSION_1_structured_spec_langgraph.ipynb) |
+
+**Demos**
+
+| Notebook | Colab |
+|---|---|
+| arXiv MCP + LangExtract + Pydantic | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_SESSION_1_arxiv_mcp_langextract_pydantic.ipynb) |
+| Multimodal RAG pipeline | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_session_01_Multimodal_RAG_Pipeline.ipynb) |
 
 #### Session 2 — Memory and Context Strategy
 
 **Hands-on**
+
 | Notebook | Colab |
 |---|---|
-| LangGraph Episodic & Procedural Memory (Tools) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_Session_2_langgraph_episodic_procedural_tools.ipynb) |
-| LangGraph Episodic & Procedural Memory (Tools) — Solution | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_Session_2_langgraph_episodic_procedural_tools_solution.ipynb) |
-
-#### Session 5 — Security and Governed MCP
+| Episodic and procedural memory | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_Session_2_langgraph_episodic_procedural.ipynb) |
 
 **Demos**
+
 | Notebook | Colab |
 |---|---|
-| A2A + MCP Governed | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_2_DEMO_Session_5_A2A_MCP_Governed.ipynb) |
-| Unsafe Agent Scenarios | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_2_DEMO_Session_5_Unsafe_Agent_Scenarios.ipynb) |
+| LangGraph memory types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_2_langgraph_memory_types.ipynb) |
 
-#### Other Day 2 Notebooks
-
-**Demos**
-| Notebook | Colab |
-|---|---|
-| arXiv MCP + LangExtract + Pydantic | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_2_DEMO_arxiv_mcp_langextract_pydantic.ipynb) |
-| arXiv MCP + LangExtract + Pydantic (Working) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_2_DEMO_arxiv_mcp_langextract_pydantic_working.ipynb) |
-| Tavily Crawl → Structured Handoff | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DAY_2_DEMO_tavily_crawl_structured_handoff.ipynb) |
+#### Session 3 — Model and Architecture Tradeoffs
 
 **Hands-on**
+
 | Notebook | Colab |
 |---|---|
-| LangGraph Episodic & Procedural Memory (Tools) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_langgraph_episodic_procedural_tools.ipynb) |
-| LangGraph Episodic & Procedural Memory (Tools) — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_langgraph_episodic_procedural_tools_SOLUTIONS.ipynb) |
-| Planner Thinking (Nebius) — Solutions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_planner_thinking_nebius_SOLUTIONS.ipynb) |
-
-### Additional Notebooks
-
-Notebooks whose filenames are not tied to a specific day or session.
+| Planner thinking modes | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_SESSION_3_planner_thinking.ipynb) |
 
 **Demos**
+
 | Notebook | Colab |
 |---|---|
-| LangGraph Memory Types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DEMO_langgraph_memory_types.ipynb) |
-| Planner Thinking vs Unified Deep Research | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DEMO_langgraph_planner_thinking_vs_unified_deep_research.ipynb) |
-| Research Context: Subagents + Supervisor | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demos/DEMO_research_context_subagents_supervisor.ipynb) |
+| Planner thinking vs unified deep research | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_3_langgraph_planner_thinking_vs_unified_deep_research.ipynb) |
+
+#### Session 4 — Observability and Evaluation
 
 **Hands-on**
+
 | Notebook | Colab |
 |---|---|
-| Tree-of-Thought (ToT) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/ch02_ToT.ipynb) |
+| Logging and checkpointing | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_SESSION_4_langgraph_logging_checkpointing.ipynb) |
+
+**Demos**
+
+| Notebook | Colab |
+|---|---|
+| Evaluation harness | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_4_eval_harness.ipynb) |
+| External evaluation pipelines (Langfuse) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_4_external_evaluation_pipelines_Langfuse.ipynb) |
+| External evaluation pipelines (LangSmith) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_4_external_evaluation_pipelines_langsmith.ipynb) |
+| RULER trace and answer ranking (LangSmith) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_4_ruler_trace_answer_ranking_langsmith.ipynb) |
+
+#### Session 5 — Security and Guardrails
+
+**Hands-on**
+
+| Notebook | Colab |
+|---|---|
+| Unsafe agent scenarios (discussion) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/hands_on/DAY_2_HANDS_ON_DISCUSSION_Session_5_Unsafe_Agent_Scenarios.ipynb) |
+
+**Demos**
+
+| Notebook | Colab |
+|---|---|
+| A2A + MCP, governed | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_5_A2A_MCP_Governed.ipynb) |
+| OWASP ASI 2026 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicolepcx/ORM_AI_Agents_Bootcamp/blob/main/demo/DAY_2_DEMO_Session_5_OWASP_ASI_2026.ipynb) |
 
 ## Running the Notebooks
 
